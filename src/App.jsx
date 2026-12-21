@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import { createMap } from "./map.js";
 import { loadMetroData } from "./services/api.js";
 import sidebarHtml from "./sidebar.html?raw";
@@ -53,6 +54,7 @@ const lines = [...new Set(data?.lineas.features.map(f => f.properties.linea))]
           </form>
         </span>
       </div>
+      <SpeedInsights />
     </>
   );
 }
