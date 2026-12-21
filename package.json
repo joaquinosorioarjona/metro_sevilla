@@ -11,6 +11,7 @@
   },
   "dependencies": {
     "@maplibre/maplibre-gl-leaflet": "^0.1.4",
+    "@vercel/speed-insights": "^2.1.1",
     "leaflet": "^1.9.4",
     "maplibre-gl": "^4.7.1",
     "pg": "^8.13.1",
